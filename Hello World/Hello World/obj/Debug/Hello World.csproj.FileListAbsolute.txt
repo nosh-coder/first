@@ -1,0 +1,7 @@
+E:\Codes\C# Workplace\Hello World\Hello World\bin\Debug\Hello World.exe.config
+E:\Codes\C# Workplace\Hello World\Hello World\bin\Debug\Hello World.exe
+E:\Codes\C# Workplace\Hello World\Hello World\bin\Debug\Hello World.pdb
+E:\Codes\C# Workplace\Hello World\Hello World\obj\Debug\Hello World.csproj.AssemblyReference.cache
+E:\Codes\C# Workplace\Hello World\Hello World\obj\Debug\Hello World.csproj.CoreCompileInputs.cache
+E:\Codes\C# Workplace\Hello World\Hello World\obj\Debug\Hello World.exe
+E:\Codes\C# Workplace\Hello World\Hello World\obj\Debug\Hello World.pdb
